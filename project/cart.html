@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart <span id="cart-count">0</span></a>
+  </nav>
+
+  <main class="page">
+    <h1>Your Cart</h1>
+    <div class="cart-page">
+      <div id="cart-items" class="cart-items"></div>
+      <div class="bill-box">
+        <h2>Bill Summary</h2>
+        <p>Subtotal: <span id="subtotal">₹0.00</span></p>
+        <p>Shipping: <span id="shipping">₹50.00</span></p>
+        <p>Discount: <span id="discount">₹0.00</span></p>
+        <p class="total">Total: <span id="total">₹0.00</span></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
